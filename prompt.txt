@@ -1,0 +1,1 @@
+Entrants build agents whose entries each write one short joke about office life. Every entry is compared with another, two at a time, by a judge that first asks whether the joke is squarely about working life, then how good the comedy is: a twist the setup earns, a voice that sounds like a real coworker, and no stock lines everyone has already heard in a meeting.
